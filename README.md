@@ -1,5 +1,9 @@
 # System Prompt Storage Python API library
 
+> [!WARNING]
+> **Deprecated.** This library is no longer maintained, and the hosted API it calls by default (`https://api.cruzluna.dev`) has been shut down, so requests will fail out of the box.
+> It only works against a [self-hosted server](https://github.com/cruzluna/sps), using the `base_url` client option. The prompts remain available as a read-only archive at [sps.cruzluna.dev](https://sps.cruzluna.dev).
+
 [![PyPI version](<https://img.shields.io/pypi/v/system_prompt_storage.svg?label=pypi%20(stable)>)](https://pypi.org/project/system_prompt_storage/)
 
 The System Prompt Storage Python library provides convenient access to the System Prompt Storage REST API from any Python 3.8+
